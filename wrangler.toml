@@ -1,0 +1,18 @@
+name = "candle-watch"
+main = "src/index.js"
+compatibility_date = "2026-11-01"
+
+[triggers]
+crons = ["*/3 * * * *"]
+
+[vars]
+DISCORD_PUBLIC_KEY = "f649913fea2a6d49bd38c4577de600aae8f269802399986bbadfe6f53a2aae12"
+APPLICATION_ID = "1578838861826756619"
+ADMIN_USER_ID = "1117094061015310376"
+
+[[kv_namespaces]]
+binding = "CANDLEWATCH_KV"
+id = "cd3ad64b58cc49a2a1098cbe4b1c3ae1"
+
+[observability]
+enabled = true
